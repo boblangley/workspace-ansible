@@ -1,5 +1,6 @@
 dotfiles_repo: git@github.com:boblangley/workspace-dotfiles.git
 github_apps:
+  boblangley:
     harnesses:
       antigravity: mmenm-gemini[bot]
       claude: mmenm-claude[bot]
