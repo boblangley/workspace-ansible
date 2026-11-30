@@ -1,0 +1,30 @@
+dotfiles_repo: git@github.com:boblangley/workspace-dotfiles.git
+github_apps:
+    harnesses:
+      antigravity: mmenm-gemini[bot]
+      claude: mmenm-claude[bot]
+      codex: mmenm-codex[bot]
+      grok: mmenm-grok[bot]
+      pi: mmenm-pi[bot]
+    automation:
+      login: mmenm-automation[bot]
+      user_id: 325064328
+    apps:
+      mmenm-automation[bot]:
+        app_id: 4834337
+        transit_key: gh-app-mmenm-automation
+      mmenm-claude[bot]:
+        app_id: 3818023
+        transit_key: gh-app-mmenm-claude
+      mmenm-codex[bot]:
+        app_id: 3817978
+        transit_key: gh-app-mmenm-codex
+      mmenm-gemini[bot]:
+        app_id: 5915963
+        transit_key: gh-app-mmenm-gemini
+      mmenm-pi[bot]:
+        app_id: 4056075
+        transit_key: gh-app-mmenm-pi
+      mmenm-grok[bot]:
+        app_id: 5915950
+        transit_key: gh-app-mmenm-grok
