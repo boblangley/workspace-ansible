@@ -1,4 +1,4 @@
-dotfiles_repo: git@github.com:boblangley/workspace-dotfiles.git
+dotfiles_repo: https://github.com/boblangley/workspace-dotfiles.git
 github_apps:
   boblangley:
     harnesses:
