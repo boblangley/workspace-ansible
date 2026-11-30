@@ -8,7 +8,7 @@ github_apps:
       pi: mmenm-pi[bot]
     automation:
       login: mmenm-automation[bot]
-      user_id: 0
+      user_id: 325064328
     apps:
       mmenm-automation[bot]:
         app_id: 4834337
