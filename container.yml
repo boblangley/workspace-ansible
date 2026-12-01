@@ -445,6 +445,7 @@
             argv:
               - chezmoi
               - update
+              - -v
               - --init
           environment:
             BAO_ADDR: "{{ lookup('env', 'BAO_ADDR') }}"
